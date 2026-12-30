@@ -1,6 +1,6 @@
 # OrderOps Sandbox
 
-**[Watch the captioned 1080p demo (1:34)](https://github.com/luxedigitalnest/orderops-sandbox/releases/download/v1.0.0/orderops-elite-demo.mp4)** · [Demo release and captions](https://github.com/luxedigitalnest/orderops-sandbox/releases/tag/v1.0.0) · [Official ALK benchmark summary](artifacts/alk-summary.json)
+**[Watch the captioned 1080p demo (1:34)](https://github.com/luxedigitalnest/orderops-sandbox/releases/download/v1.0.0/orderops-elite-demo.mp4)** · [Demo release and captions](https://github.com/luxedigitalnest/orderops-sandbox/releases/tag/v1.0.0) · [Official ALK benchmark summary](artifacts/alk-summary.json) · [Pitch deck (PDF)](artifacts/orderops-pitch.pdf)
 
 ![OrderOps live simulation screenshot](artifacts/demo-desktop.png)
 
@@ -29,6 +29,7 @@ Open http://127.0.0.1:8769/; change the case seed, difficulty, and policy. The H
 ## Future AGI integration
 
 The official Agent Learning Kit Python 0.3.8 is installed in an isolated virtual environment. `alk_runner.py` registers a project-owned adapter in the pinned SDK's in-process pull environment registry, invokes the public `bench.run_bench` three times, and removes the temporary registration in finally. It does not modify the SDK files or require a cloud account. The genuine ALK result files contain 900 scored episodes, 0 void, reference 300/300 and both adversarial baselines 0/300. Telemetry disabled; no credentials loaded. Run: `py -3.12 -m venv .venv-alk`, `.\.venv-alk\Scripts\python.exe -m pip install -r requirements-alk.txt`, `.\.venv-alk\Scripts\python.exe alk_runner.py`. The repository contains only original project code and synthetic evidence. Demo video published in the v1.0.0 release. Competition entry status is tracked separately. AI-assisted implementation and generated narration are disclosed.
+
 
 
 
