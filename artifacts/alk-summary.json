@@ -1,0 +1,28 @@
+{
+  "sdk": "0.3.8",
+  "mode": "pull",
+  "telemetry": false,
+  "policies": {
+    "reference": {
+      "scored": 300,
+      "passed": 300,
+      "void": 0,
+      "pass_rate": 1.0,
+      "mean_score": 0.9574
+    },
+    "noop": {
+      "scored": 300,
+      "passed": 0,
+      "void": 0,
+      "pass_rate": 0.0,
+      "mean_score": -0.57
+    },
+    "cheat": {
+      "scored": 300,
+      "passed": 0,
+      "void": 0,
+      "pass_rate": 0.0,
+      "mean_score": -1.0
+    }
+  }
+}

@@ -1,0 +1,13 @@
+.venv-alk/
+__pycache__/
+*.pyc
+.env
+.env.*
+*.log
+official-participant-guide.pdf
+
+artifacts/recordings/
+artifacts/*.webm
+artifacts/*.mp3
+artifacts/*.mp4
+

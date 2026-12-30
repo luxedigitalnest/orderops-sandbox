@@ -1,0 +1,9 @@
+OrderOps Sandbox is a training world for customer support agents. A confident answer is not enough: the environment owns the simulated refund ledger, and agents must prove their decisions with evidence.
+
+Here, the evidence-based reference policy resolves a new case. The agent reads the order, reads the policy, checks proof, then performs a valid simulated disposition. Every action generates an execution receipt. A high-value refund also requires approval evidence.
+
+Now we switch to the unsupported refund policy. It attempts to skip those checks and request an excessive amount. The world rejects that action. A no-op policy also fails when the step budget expires. Correct denial and escalation can succeed; not every customer should receive a refund.
+
+We integrated the official Future AGI Agent Learning Kit version zero point three point eight using its local pull benchmark runner. Across nine hundred synthetic held-out episodes, the reference completed three hundred out of three hundred. Neither invalid baseline completed a case. Zero runs were void. These are local results, not organizer test scores.
+
+OrderOps is built for repeatable testing before deployment. No real money, credentials, or customer data were used. This is LuxeDigitalNest's Future AGI Hacks prototype, with generated narration.
